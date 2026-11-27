@@ -71,6 +71,20 @@ flowchart LR
 
 > El paso de la lógica combinacional a la lógica secuencial marca la transición hacia sistemas digitales con verdadera memoria y comportamiento temporal. Desde el encaminamiento modular con bloques MSI y el almacenamiento elemental en latches, hasta la precisión del disparo por flanco en flip-flops y la formalización mediante máquinas de estados finitos de Moore y de Mealy, esta unidad consolidó el método sistemático que permite convertir especificaciones dependientes del tiempo en circuitos sincrónicos confiables y optimizados.
 
+### 🤖 Declaración de IA — Unidad 2
+
+> **Declaración de uso de Inteligencia Artificial Generativa:**  
+> Para la elaboración de la **Unidad 2** de este cuaderno digital, las herramientas de inteligencia artificial generativa se utilizaron **únicamente** como apoyo técnico para mejorar la estética y estructura visual en Markdown, diseñar gráficas y diagramas (bloques, cronogramas y máquinas de estados) y orientar las instrucciones de organización de carpetas y navegación en el repositorio. Todo el contenido académico de las semanas 5, 7, 8 y 9 fue **investigado, redactado y verificado por el estudiante (Luis Anderson Carranza Quispe)**, contrastando cada tabla de verdad, ecuación y procedimiento con el sílabo de la asignatura y las fuentes bibliográficas consultadas.
+
+### 📖 Bibliografía — Unidad 2
+
+* **Pollán, T.** — *Bloques combinacionales: Decodificadores, multiplexores, demultiplexores y codificadores* (Universidad de Zaragoza): [Acceder al recurso en PDF](https://diec.unizar.es/~tpollan/libro/Apuntes/dig04.pdf)
+* **DigiSim.io** — *Tutorial de demultiplexores (1 a 4 y 1 a 8) y su relación con decodificadores*: [Acceder al recurso en español](https://digisim.io/es/blog/demultiplexer-tutorial-1-to-4-and-1-to-8)
+* **Instituto Nacional de Educación Tecnológica (INET)** — *Fundamentos de los Circuitos Secuenciales: Latches SR, D y Flip-Flops*: [Acceder al recurso en PDF](https://www.inet.edu.ar/wp-content/uploads/2023/02/INET-CircuitosSecuenciales.pdf)
+* **Tecnología y Pedagogía** — *Circuito Integrado 555: operación astable, pines, frecuencia y ciclo de trabajo*: [Acceder al recurso en español](https://www.tecnologiaypedagogia.net/2020/07/circuito-integrado-555.html)
+* **Departamento de Tecnología Electrónica (Universidad de Sevilla)** — *Tema 7: Circuitos Secuenciales (Latches, Flip-Flops disparados por flanco y metaestabilidad)*: [Acceder a los apuntes en español](https://www.dte.us.es/docencia/etsii/gii-ti/cedti/grupoDavidGuerrero/secuenciales)
+* **OpenCourseWare — Universidad Carlos III de Madrid (UC3M)** — *Circuitos Secuenciales Síncronos y Máquinas de Estados Finitos (Modelos de Moore y Mealy)*: [Acceder al recurso en PDF](https://ocw.uc3m.es/pluginfile.php/2308/mod_page/content/22/Tema6_circuitos_secuenciales.pdf)
+* **Dialnet — Universidad de La Rioja** — *Metodología para el diseño de autómatas finitos (Modelos de Moore y Mealy)*: [Acceder al artículo en PDF](https://dialnet.unirioja.es/descarga/articulo/4322379.pdf)
 ---
 
 ## 📂 Estructura de la Carpeta `unidad 2`
